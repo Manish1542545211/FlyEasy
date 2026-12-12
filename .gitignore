@@ -26,3 +26,6 @@ dist-ssr
 *.sln
 *.sw?
 *.zip
+
+# Local tool settings
+.claude

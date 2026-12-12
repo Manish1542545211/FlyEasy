@@ -9,8 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "test:verify": "node test-verification.mjs"
+    "test:watch": "vitest"
   },
   "dependencies": {
     "firebase": "^12.19.0",
