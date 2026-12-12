@@ -1,8 +1,6 @@
-export const CITIES = [
-  { code: 'DEL', name: 'Delhi (DEL)', city: 'Delhi' },
-  { code: 'BOM', name: 'Mumbai (BOM)', city: 'Mumbai' },
-  { code: 'BLR', name: 'Bangalore (BLR)', city: 'Bangalore' },
-];
+import { CITIES as ALL_INDIAN_CITIES } from './airports.js';
+
+export const CITIES = ALL_INDIAN_CITIES;
 
 export const INITIAL_FLIGHTS = [
   {
