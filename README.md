@@ -1,5 +1,7 @@
 # FlyEasy Airlines
 
+**Live demo:** https://fly-easy-iota.vercel.app
+
 A flight booking web app for domestic travel across India, built with React 19 and Vite.
 
 ## Features
